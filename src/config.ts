@@ -1,0 +1,1 @@
+// Configuration functionality will be implemented here
