@@ -2,3 +2,7 @@ node_modules/
 out/
 .vscode-test/
 *.vsix
+vscode.d.ts
+
+# Claude Sonnet用フォルダ（Git除外）
+claude/
